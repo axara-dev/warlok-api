@@ -17,10 +17,10 @@ import {
 } from "../common/swagger/swagger.constants";
 
 @ApiTags("Users")
-@ApiBearerAuth()
 @Controller("users")
 export class UsersController {
   @Get("me")
+  @ApiBearerAuth()
   @ApiOperation({
     summary: "Get current user",
     description: "Returns the currently authenticated user."
